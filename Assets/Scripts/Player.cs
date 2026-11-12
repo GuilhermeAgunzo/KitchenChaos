@@ -30,5 +30,7 @@ public class Player : MonoBehaviour
         Vector3 moveDir = new Vector3(inputVector.normalized.x, 0f, inputVector.normalized.y);
         transform.position += moveDir * moveSpeed * Time.deltaTime;
 
+        float rotateSpeed = 10f;
+        transform.forward = Vector3.Slerp(transform.forward, moveDir, Time.deltaTime * rotateSpeed);
     }
 }
