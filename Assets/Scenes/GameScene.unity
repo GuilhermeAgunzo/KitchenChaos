@@ -567,6 +567,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ClearCounter (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8232618487841753624, guid: 113414a7db6abe847a7f6804556c4899, type: 3}
+      propertyPath: tomatoPrefab
+      value: 
+      objectReference: {fileID: 6039928641885630225, guid: 4624ade3a7d367449b805560b7a9d2f1, type: 3}
+    - target: {fileID: 8232618487841753624, guid: 113414a7db6abe847a7f6804556c4899, type: 3}
+      propertyPath: kitchenObjectSO
+      value: 
+      objectReference: {fileID: 11400000, guid: 85058bc1e9d8ee44e8107ddd2ba5de38, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -943,6 +951,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ClearCounter
       objectReference: {fileID: 0}
+    - target: {fileID: 8232618487841753624, guid: 113414a7db6abe847a7f6804556c4899, type: 3}
+      propertyPath: kitchenObjectSO
+      value: 
+      objectReference: {fileID: 11400000, guid: 32ece9678b8d1f649965d8c986b23287, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
