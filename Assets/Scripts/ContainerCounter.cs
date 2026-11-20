@@ -1,0 +1,18 @@
+using System;
+using UnityEngine;
+
+public class ContainerCounter : BaseCounter
+{
+    public event EventHandler OnPlayerGrabObject;
+
+    [SerializeField] private KitchenObjectSO kitchenObjectSO;
+
+    public override void Interact(Player player)
+    {
+        Transform kitchenObjectTransform = Instantiate(kitchenObjectSO.prefab);
+        kitchenObjectTransform.GetComponent<KitchenObject>().SetkitchenObjectParent(player);
+
+        OnPlayerGrabObject?.Invoke(this, EventArgs.Empty);
+    }
+
+}
