@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CuttingRecipeSO
   input: {fileID: 11400000, guid: 32ece9678b8d1f649965d8c986b23287, type: 2}
   output: {fileID: 11400000, guid: 9d909a425a8cc1a4d8c7082905aa8fc8, type: 2}
+  cuttingProgressMax: 3
