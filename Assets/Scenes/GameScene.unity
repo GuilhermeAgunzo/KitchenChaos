@@ -1215,6 +1215,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4128405764720781001, guid: f265a108c49c69c4da37fa7da2015a0b, type: 3}
+      propertyPath: cutKitchenObjectSO
+      value: 
+      objectReference: {fileID: 11400000, guid: 9d909a425a8cc1a4d8c7082905aa8fc8, type: 2}
     - target: {fileID: 9153829859933322564, guid: f265a108c49c69c4da37fa7da2015a0b, type: 3}
       propertyPath: m_Name
       value: CuttingCounter
