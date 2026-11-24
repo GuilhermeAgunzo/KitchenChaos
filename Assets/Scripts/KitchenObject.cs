@@ -19,12 +19,13 @@ public class KitchenObject : MonoBehaviour
         }
 
         this.kitchenObjectParent = kitchenObjectParent;
-        kitchenObjectParent.SetKitchenObject(this);
 
         if (kitchenObjectParent.HasKitchenObject())
         {
             Debug.LogError("IKitchenObjectParent already has a KitchenObject");
         }
+
+        kitchenObjectParent.SetKitchenObject(this);
 
         transform.parent = kitchenObjectParent.GetKitchenObjectFollowTransform();
         transform.localPosition = Vector3.zero;
