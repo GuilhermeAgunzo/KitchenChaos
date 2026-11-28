@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6039928641885630225}
-  - component: {fileID: 161662942468392162}
+  - component: {fileID: -4852728224424529669}
   m_Layer: 0
   m_Name: Plate
   m_TagString: Untagged
@@ -33,7 +33,7 @@ Transform:
   - {fileID: 2925816580850015387}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &161662942468392162
+--- !u!114 &-4852728224424529669
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -42,10 +42,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 4806301445364198780}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57855f86e0cbd3f429a81e29ab83a58c, type: 3}
+  m_Script: {fileID: 11500000, guid: b8693ed3d9cbef942a27a6fbdc49afee, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::KitchenObject
+  m_EditorClassIdentifier: Assembly-CSharp::PlateKitchenObject
   kitchenObjectSO: {fileID: 11400000, guid: 648e46f69ef040144b7843a18924d47d, type: 2}
+  validKitchenObjectSOList:
+  - {fileID: 11400000, guid: 6aa86e02e29db3c4199f628acb6a154b, type: 2}
+  - {fileID: 11400000, guid: 199fc7ac1af2e364e999c5c24945c817, type: 2}
+  - {fileID: 11400000, guid: 328647d95a9c8b04dafd4920eb291f45, type: 2}
+  - {fileID: 11400000, guid: 616b8e1264d59b24f833562813d2aa17, type: 2}
+  - {fileID: 11400000, guid: b6eeccdc78c0ee6409f2a7c3168560a6, type: 2}
+  - {fileID: 11400000, guid: 9d909a425a8cc1a4d8c7082905aa8fc8, type: 2}
+  kitchenObjectSOList: []
 --- !u!1001 &2049306771792316955
 PrefabInstance:
   m_ObjectHideFlags: 0
