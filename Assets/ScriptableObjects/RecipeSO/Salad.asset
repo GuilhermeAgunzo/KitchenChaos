@@ -15,4 +15,4 @@ MonoBehaviour:
   kitchenObjectSOList:
   - {fileID: 11400000, guid: 199fc7ac1af2e364e999c5c24945c817, type: 2}
   - {fileID: 11400000, guid: 9d909a425a8cc1a4d8c7082905aa8fc8, type: 2}
-  recipeName: MEGAburger
+  recipeName: Salad
