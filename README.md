@@ -1,6 +1,6 @@
 # 🍳 Kitchen Chaos
 
-> **Status:** Work in Progress — core gameplay loop is playable; pause/options menus and final polish up next.
+> **Status:** Work in Progress — core gameplay, menus, and options are playable; final polish up next.
 
 An Overcooked-style 3D cooking game built with **Unity 6** and **C#**. This project is a hands-on refresher on Unity game development, focusing on clean code, modular gameplay systems, and modern Unity architecture.
 
@@ -27,13 +27,12 @@ An Overcooked-style 3D cooking game built with **Unity 6** and **C#**. This proj
 - [x] **Plating System** — Assembling multi-ingredient dishes on plates with dynamic 3D visuals and world-space ingredient icons (`PlateKitchenObject`, `PlateCompleteVisual`, `PlateIconsUI`)
 - [x] **Delivery & Order Management** — Timed recipe queue, dish validation, and live order UI (`DeliveryManager`, `DeliveryCounter`, `DeliveryManagerUI`)
 - [x] **Core Game Loop** — Start countdown, gameplay timer, and game over screen with delivered recipe score (`KitchenGameManager`, `GameStartCountdownUI`, `GamePlayingClockUI`, `GameOverUI`)
-- [x] **Audio System** — Event-driven sound effects and background music (`SoundManager`, `AudioClipRefsSO`)
+- [x] **Audio System** — Event-driven sound effects and background music with persistent volume controls (`SoundManager`, `MusicManager`, `AudioClipRefsSO`)
 - [x] **Main Menu & Scene Loading** — Title screen transitioning through a dedicated loading scene (`MainMenuUI`, `Loader`, `LoaderCallback`)
+- [x] **Pause & Options Menus** — In-game pause menu, SFX/music volume controls, and interactive keybinding rebinds saved with `PlayerPrefs` (`GamePauseUI`, `OptionsUI`, `GameInput`)
 - [x] **Data-Driven Recipes & Assets** — `ScriptableObject` definitions for kitchen objects, recipes, and audio clips
 
 ### Up Next
-- [ ] Pause menu
-- [ ] Options menu (volume controls & keybinding rebinds)
 - [ ] Gameplay polish (burn warnings, tutorial UI & gamepad support)
 
 ---
@@ -46,8 +45,8 @@ An Overcooked-style 3D cooking game built with **Unity 6** and **C#**. This proj
   - `IKitchenObjectParent` — Shared ownership contract between the player and counters for passing `KitchenObject` instances cleanly.
   - `IHasProgress` — Unified progress-reporting interface driving world-space progress bars across cutting and cooking stations.
 - **ScriptableObjects:** Reusable data containers (`KitchenObjectSO`, `CuttingRecipeSO`, `FryingRecipeSO`, `BurningRecipeSO`, `RecipeSO`, `RecipeListSO`, `AudioClipRefsSO`) to define items, recipes, and sound banks without hardcoding.
-- **Scene Transition Flow:** Centralized `Loader` + `LoaderCallback` pattern routing scene changes (`MainMenuScene` → `LoadingScene` → `GameScene`).
-- **New Input System:** Event-driven input handling isolated in `GameInput`.
+- **Scene Transition & Static Cleanup:** Centralized `Loader` + `LoaderCallback` pattern routing scene changes (`MainMenuScene` → `LoadingScene` → `GameScene`), paired with `ResetStaticDataManager` to safely clear static events on reload.
+- **New Input System & Persistence:** Event-driven input handling isolated in `GameInput` with interactive key rebinding (`PerformInteractiveRebinding`), proper disposal in `OnDestroy`, and `PlayerPrefs` persistence for JSON binding overrides and audio levels.
 
 ---
 
