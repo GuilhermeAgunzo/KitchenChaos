@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BurningRecipeSO
   input: {fileID: 11400000, guid: 616b8e1264d59b24f833562813d2aa17, type: 2}
   output: {fileID: 11400000, guid: b6eeccdc78c0ee6409f2a7c3168560a6, type: 2}
-  burningTimerMax: 5
+  burningTimerMax: 6

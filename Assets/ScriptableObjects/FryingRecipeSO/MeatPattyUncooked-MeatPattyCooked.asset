@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FryingRecipeSO
   input: {fileID: 11400000, guid: b1766fe9ea349f94aa37d95e1abf9260, type: 2}
   output: {fileID: 11400000, guid: 616b8e1264d59b24f833562813d2aa17, type: 2}
-  fryingTimerMax: 3
+  fryingTimerMax: 5
