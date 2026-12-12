@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentVersion: 1.01
   subtype: kitchenchaos
-  lastShownTimestamp: 1796941265
+  lastShownTimestamp: 1797041871
   lastUpdateResponse:
     version: 1.01
     versionUrl: https://unitycodemonkey.com
-  checkedLastUpdateTimestamp: 1796941265
+  checkedLastUpdateTimestamp: 1797041871
   lastQOTDResponse:
     questionId: 365
     questionText: 'What is the possible error in this code:
@@ -39,25 +39,25 @@ MonoBehaviour:
     answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1796941265
+  lastQotdTimestamp: 1797041871
   lastDynamicHeaderResponse:
     topImageUrl: https://codemonkeyexternal.blob.core.windows.net/external/Misc/codeMonkeyEndOfSummerBundleOct26.png
     topText: Back for a limited time until the END OF SUMMER, 80% OFF all my Courses and Games!
     topLink: summerbundle
     bottomText: FREE Game Dev Insights every week straight to your inbox!
     bottomLink: gamedevreport
-  lastDynamicHeaderTimestamp: 1796941265
+  lastDynamicHeaderTimestamp: 1797041871
   websiteLatestMessage:
     text: <a href="https://cmonkey.co/freecourses">Check out all my FREE courses! Click here!</a>
-  websiteLatestMessageTimestamp: 1796941265
+  websiteLatestMessageTimestamp: 1797041871
   websiteLatestVideos:
     videos:
+    - youTubeId: rFCX-liiqVs
+      title: Unity 6.7 is AWESOME! (and the future is even better!)
     - youTubeId: d9OVq0cPog8
       title: AI slop is NOT the problem with Steam!
     - youTubeId: HAmfeaEB2TE
       title: TOP 10 NEW Games, Made with Unity! (NOVEMBER 2026)
     - youTubeId: Bcn8Tx_D5_U
       title: I Made a Game in Unity Spark!
-    - youTubeId: QrI_7v03SXE
-      title: TOP 10 NEW Tools and Visuals NOVEMBER 2026!
-  websiteLatestVideosTimestamp: 1796941265
+  websiteLatestVideosTimestamp: 1797041871
